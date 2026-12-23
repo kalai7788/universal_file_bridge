@@ -1,0 +1,8 @@
+name: universal_file_bridge
+version: 0.1.0
+description: Stream selected files without local paths, enforce byte limits and report progress in Dart and Flutter.
+repository: https://github.com/kalai7788/universal_file_bridge
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dev_dependencies:
+  test: ^1.25.0
